@@ -1,0 +1,1 @@
+Page for 2D top-down map
